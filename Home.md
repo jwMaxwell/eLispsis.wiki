@@ -7,7 +7,7 @@ Welcome to the eLispsis wiki!
 4. [Fourth Example](#fourth-example
 
 # Core Functions
---|--|--
+-- | -- | --
 `quote` | returns a literal of its parameter | `(quote Hello)` => `Hello`
 `atom` | returns `t` if the parameter is atomic (not a list) | `(atom '(a b c d))` => `()`
 `eq` | returns `t` if both parameters are equal | `(eq 'hi 'hi)` => `t`
@@ -23,4 +23,4 @@ Welcome to the eLispsis wiki!
 `read` | gets user input and prints parameter | `(read "What's your name? ")`
 `import` | imports an eLispsis file (path is relative to main.js) | `(import library/stdlib.el)`
 `meta` | returns the result of a NodeJS statement | `(print (meta "4 + 5"))` => `9`
---|--|--
+-- | -- | --
