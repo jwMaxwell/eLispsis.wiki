@@ -1,10 +1,11 @@
 Welcome to the eLispsis wiki!
 
 # Table of Contents
-1. [Core Functions](#core-functions)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
-4. [Fourth Example](#fourth-example
+1. [Introduction](#introduction)
+2. [Core Functions](#core-functions)
+3. [Operators](#operators)
+4. [Coding Examples](#coding-examples)
+5. [Expansion](#Expansion)
 
 # Core Functions
 Name | Description | Example
