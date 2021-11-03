@@ -7,8 +7,8 @@ Welcome to the eLispsis wiki!
 4. [Fourth Example](#fourth-example
 
 # Core Functions
---- | --- | ---
 Name | Description | Example
+--- | --- | ---
 `quote` | returns a literal of its parameter | `(quote Hello)` => `Hello`
 `atom` | returns `t` if the parameter is atomic (not a list) | `(atom '(a b c d))` => `()`
 `eq` | returns `t` if both parameters are equal | `(eq 'hi 'hi)` => `t`
