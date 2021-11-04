@@ -45,4 +45,6 @@ Example usage:
 (defun overlyComplicatedHelloWorld ()
   (... (setq hi "Hello, world!")
     (print hi)))
+
+(overlyComplicatedHelloWorld) ;;This would simply print "Hello, world!"
 ``` 
