@@ -12,3 +12,10 @@ Let's say you wanted to add file management to the language.
 
 (readFile "~/hello-world.txt")
 ```
+
+In this example, we were able to create a function, which will read a file (in utf8/ascii) and return its contents as a string. If we expand this further, we could then create an entire file IO system.
+
+# Language saftey
+`meta` was implemented in a very simple and insecure way. Misusing or not fully understanding `meta` can easily lead to eLispsis failing to function properly. 
+
+WIP TODO
