@@ -1,5 +1,3 @@
-Welcome to the eLispsis wiki!
-
 # Core Functions
 Name | Description | Example
 --- | --- | ---
