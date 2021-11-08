@@ -1,1 +1,1 @@
-Welcome to the eLispsis wiki!
+eLispsis was the second iteration of the ANOP programming language. Do to many faults in the original code, lack of freedom, and an overwhelming sense of underwhelmingness, ANOP was tossed aside and a new approach was taken.
